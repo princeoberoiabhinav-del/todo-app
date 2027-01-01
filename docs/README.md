@@ -33,8 +33,9 @@ For more detailed information, please refer to the following resources:
 
 - [Architecture Guide](docs/ARCHITECTURE.md)
 - [API Reference](docs/API.md)
-- [Contributing Guidelines](CONTRIBUTING.md)
+- [Installation Guide](docs/INSTALLATION.md)
+- [Contributing Guidelines](docs/CONTRIBUTING.md)
 
 ## License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License.
